@@ -1,0 +1,39 @@
+---------------TFT----------------
+VCC  3.3V
+GND  GND
+CS   D4
+DS   D17
+RST  D18
+SDA  D26
+SCL  D25
+--------------RFID----------------
+VCC  3.3V
+GND  GND
+SDA  D33
+SCK  D25
+MOSI D26
+MISO D21
+RST  D22
+--------------BOUTUN----------------
+GND  GND
+UP   D12
+OK   D5
+DOWN D32
+MENU D14
+RETU D13
+--------------IR TX ----------------
+VCC  5V
+GND  GND
+DATA D27
+--------------IR RX----------------
+VCC  5V
+GND  GND
+DATA D19
+------------433 HZ TX ----------------
+VCC  5V
+GND  GND
+DATA D23
+-------------433 HZ RX----------------
+VCC  5V
+GND  GND
+DATA D34
